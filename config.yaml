@@ -9,3 +9,8 @@ buildConfiguration:
 livePreviewConfiguration:
   setupCommand: "npm install -g serve@13.0.4"
   serveCommand: "npx serve src -p 8080"
+dynamicRoutes:
+  -
+    from: /*
+    to: /YEXT_NAN_TEST/:splat
+    status: 302
