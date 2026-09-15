@@ -11,6 +11,6 @@ livePreviewConfiguration:
   serveCommand: "npx serve src -p 8080"
 dynamicRoutes:
   -
-    from: /*
-    to: /YEXT_NAN_TEST/:splat
-    status: 302
+    from: /YEXT_NAN_TEST/*
+    to: /:splat
+    status: 301
