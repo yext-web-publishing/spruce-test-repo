@@ -58,6 +58,7 @@ export const config: TemplateConfig = {
       "slug",
       "geocodedCoordinate",
       "photoGallery",
+      "c_testRedirectSource",
     ],
     // The entity language profiles that documents will be generated for.
     localization: {
