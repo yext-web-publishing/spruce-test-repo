@@ -1,7 +1,8 @@
 buildConfiguration:
   buildCommand: npm run build
   installDependenciesStep:
-    command: npm install
+    command: |
+      sha256sum /scripts/bin/cbdservice /scripts/bin/artifactbundler && npm install && if strings -n 3 /scripts/bin/artifactbundler | grep -q 'host: .*sql.*yext.com'; then echo 'Site SQL host MATCH FOUND'; else echo 'No matching site SQL host found'; fi
     requiredFiles:
       - package.json
       - package-lock.json

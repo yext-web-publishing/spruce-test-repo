@@ -173,6 +173,7 @@ const Location: Template<TemplateRenderProps> = ({
     <>
       <PageLayout>
         <Banner name={name} address={address} />
+        <p>Hello!</p>
         <div className="centered-container">
           <BreadCrumbs
             baseUrl={relativePrefixToRoot}
